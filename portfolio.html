@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Portfolio - Nguyen Le Gia Bao</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+
+        <!--Navbar-->
+        <nav class="navbar">
+            <div class="nav-logo">PORTFOLIO</div>
+            <div class="nav-links">
+                <!--liên kết sang các trang còn lại-->
+                <a href="portfolio.html" class="nav-btn active-page">Page 1 portfolio</a>
+                <a href="mygame.html" class="nav-btn">Page 2 my game</a>
+                <a href="todo.html" class="nav-btn">Page 3 todo </a>
+            </div>
+        </nav>
+        
+        <!--Hero section-->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="avatar"></div>
+                <div class="hero-text">
+                    <h1>HELLO, I'M BAO</h1>
+                    <p class="tagline">A GAME DEVELOPER</p>
+                </div>
+            </div>
+        </section>
+
+        <!--Tab section-->
+        <section class="tab-section">
+
+            <!--3 nút để tab-->
+            <div class="tab-btns">
+                <button class="tab-btn active-tab" data-tab="about">About me</button>
+                <button class="tab-btn" data-tab="skills">My skills</button>
+                <button class="tab-btn" data-tab="contact">Contact</button>
+            </div>
+
+            <!--Nội dung của các tab-->
+            <div class="tab-content">
+                <div class="tab-panel active-panel" id="about">
+                    <p>I am a senior student at NIIE Institute. My focus is on experiencing and developing indie games. My core expertise lies in content creation and gameplay mechanics design. 
+                        Currently, I am directly involved in developing a 2D indie game project on the Unity platform. 
+                        My hands-on work includes programming game logic in C#, building interactive scripting systems, level design, and optimizing the core player loop to ensure game balance. 
+                        My goal is to apply technical skills to practical production processes to create complete independent game products.
+                        I am always eager to learn new tools and programming languages to turn creative ideas into complete and engaging games.</p>
+                </div>
+                <div class="tab-panel" id="skills">
+                    <div class="skill-grid">
+                        <div class="skill-card">HTML</div>
+                        <div class="skill-card">CSS</div>
+                        <div class="skill-card">JavaScript</div>
+                        <div class="skill-card">PHP</div>
+                        <div class="skill-card">Unity</div>
+                        <div class="skill-card">C#</div>
+                    </div>
+                </div>
+                <div class="tab-panel" id="contact">
+                    <p>Email: nguyenbbaaoo6624@gmail.com</p>
+                    <p>Phone: 0703538123</p>
+                    <p>Github: nguyenbbaaoo6624-del</p>
+                </div>
+            </div>
+        </section>
+        <script src="index.js"></script>
+    </body>
+</html>
