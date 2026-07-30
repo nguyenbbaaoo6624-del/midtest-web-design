@@ -549,3 +549,56 @@ body {
     object-fit: contain;
     display: block;
 }
+
+@media (max-width: 768px) {
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Page 2: My Game */
+    .thanks-section, .game-text {
+        padding: 30px 20px;
+    }
+    .game-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .game-img-wrap {
+        width: 100%;
+        padding: 20px 10px;
+    }
+
+    /* Page 3: Todo List */
+    .quote-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 20px;
+    }
+    .remember-title, .q-tl, .q-tr, .q-bl, .q-br, .streak-bar {
+        grid-column: 1;
+        grid-row: auto;
+    }
+    .streak-bar {
+        flex-wrap: wrap;
+    }
+    .streak-bar::before {
+        display: none;
+    }
+    .todo-input-row, .todo-list {
+        width: 100%;
+    }
+    .todo-input-row {
+        flex-direction: column;
+    }
+    .todo-input {
+        width: 100%;
+    }
+}

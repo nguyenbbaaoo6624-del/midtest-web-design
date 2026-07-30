@@ -16,7 +16,7 @@ Dự án phát triển giao diện web tĩnh, bao gồm 3 trang chính:
 * JavaScript (DOM Manipulation, LocalStorage)
 * Nguồn tài nguyên ngoài: Google Fonts (Instrument Serif)
 
-## Hướng dẫn khởi chạy
-1. Sao chép (clone) repository này về máy tính:
-   ```bash
-   git clone [https://github.com/nguyenbbaaoo6624-del/midtest-web-design.git](https://github.com/nguyenbbaaoo6624-del/midtest-web-design.git)
+## link live demo
+
+
+## link figma
