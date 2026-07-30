@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Todo list - Nguyen Le Gia Bao</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="nav-logo">NEED TO DO IN DAY</div>
+            <div class="nav-links">
+                <a href="portfolio.html" class="nav-btn">Page 1 portfolio</a>
+                <a href="mygame.html" class="nav-btn">Page 2 my game</a>
+                <a href="todo.html" class="nav-btn active-page">Page 3 todo</a>
+            </div>
+        </nav>
+
+        <!--Banner remember-->
+        <section class="remember-section">
+            <div class="remember-quotes">
+                <div class="quote-grid">
+                    <p class="quote q-tl">Everyone has to start somewhere</p>
+                    <h1 class="remember-title">REMEMBER</h1>
+                    <p class="quote q-tr">Daily perseverance will help you accumulate success</p>
+    
+                    <p class="quote q-bl">Be stricter with yourself, comfort is a dangerous temptation</p>
+                    <div class="streak-bar"></div>
+                    <p class="quote q-br">Regret is a type of pain, it is the most painful and will never fade</p>
+                </div>
+            </div>
+        </section>
+
+        <!--phần todo list-->
+        <section class="todo-section">
+
+            <!--ô nhập task-->
+            <div class="todo-input-row">
+                <span class="todo-num">00</span>
+                <input type="text" id="newtask" class="todo-input" placeholder="Nhập công việc bạn muốn làm hôm nay: . . . " />
+                <button id="addBtn" class="todo-action-btn add-btn">+</button>
+                <button id="clearBtn" class="todo-action-btn dele-btn">-</button>
+            </div>
+
+            <!--danh sách task-->
+            <div id="todolist" class="todo-list"></div>
+        </section>
+        <script src="todo.js"></script>
+    </body>
+</html>
