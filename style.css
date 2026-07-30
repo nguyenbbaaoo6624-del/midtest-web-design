@@ -5,6 +5,7 @@
     font-family: Arial, sans-serif;
 }
 
+/* trang 1 portfolio*/
 body {
     background-color: #1a1a2e;
 }
@@ -216,3 +217,107 @@ body {
     color: #000;
 }
 
+/* trang 2 my game*/
+.thanks-section {
+    background: linear-gradient(to right, #04d2f7, #04f133);
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    min-height: auto;
+    border-radius: 20px;
+    border: none; 
+    margin: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.thanks-title {
+    font-family: "Instrument Serif", serif; 
+    font-size: 4.5rem;
+    color: white;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+    font-weight: normal;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.thanks-desc {
+    font-family: "Instrument Serif", serif; 
+    color: white; 
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.3rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.game-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+/* khung ảnh*/
+.game-img-wrap {
+    flex-shrink: 0;
+    width: 350px;
+    background: linear-gradient(to bottom right, #04d2f7, #04f133);
+    padding: 30px 24px;
+    border-radius: 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.game-img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #000000;
+    display: block;
+    margin-bottom: 20px;
+}
+
+/* text bên phải*/
+.game-text {
+    background-color: #04847a;
+    padding: 35px 40px;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+}
+
+.game-text p {
+    color: #ffffff;
+    line-height: 1.8;
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+/* label bên dưới ảnh*/
+.game-img-label {
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: #00c767;
+    padding: 8px 24px;
+    border-radius: 20px;
+    border: 2px solid #ffffff;
+    margin-top: 0;
+}
+
+/* footer*/
+.footer {
+    background-color: #0D1117;
+    text-align: center;
+    padding: 20px;
+    color: #555;
+    font-size: 0.85rem;
+    border-top: 1px solid #222;
+}
