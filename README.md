@@ -17,6 +17,7 @@ Dự án phát triển giao diện web tĩnh, bao gồm 3 trang chính:
 * Nguồn tài nguyên ngoài: Google Fonts (Instrument Serif)
 
 ## link live demo
-
+https://nguyenbbaaoo6624-del.github.io/midtest-web-design/
 
 ## link figma
+https://www.figma.com/design/vCrpuAjtzzKIic2XSyHzuP/Untitled?node-id=0-1&t=JhsadC0yAS1V99MA-1
